@@ -1,0 +1,15 @@
+key: value
+
+myList:
+  - item1
+  - item2
+  - ite,3
+
+mydict:
+  key1:value1
+  key2:value2
+
+multi-line-str: |
+  hello-world
+  This is a 
+  multi-line-string

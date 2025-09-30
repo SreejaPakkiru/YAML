@@ -6,7 +6,7 @@ data = {
   "employee": True
 }
 
-with open(r"C:\Users\SreejaPakkiru\YAML\1_nested.yaml", "w") as f:
+with open("nested.yaml", "w") as f:
   yaml.dump(data,f)
 
 print('YAML file created')

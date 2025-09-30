@@ -1,0 +1,14 @@
+address: &address
+  street: Mystreet
+  city: Mycity
+  state: Mystate
+
+person1:
+  name: John
+  age: 23
+  address: *address
+
+person2:
+  name: Sam
+  age: 25
+  address: *address
